@@ -8,7 +8,7 @@ Ein digitales Kombiinstrument für den schmalen Bildschirm hinter dem Lenkrad.
 
 **1920 × 440** &nbsp; · &nbsp; **Assetto Corsa EVO** &nbsp; · &nbsp; **km/h & °C**
 
-![TrackView in Fahrt mit 102 km/h im dritten Gang bei 5.122 Umdrehungen pro Minute](docs/screenshots/trackview.png)
+![TrackView im Stand mit roten Akzenten und neutraler Gangstellung](docs/screenshots/trackview.png)
 
 [Dashboard herunterladen](https://github.com/vgarcia007/TrackView_Ultrawide_1920x440/archive/refs/heads/main.zip) &nbsp; · &nbsp; [Installation](#installation) &nbsp; · &nbsp; [SimHub](https://www.simhubdash.com/)
 
@@ -29,14 +29,14 @@ Unter der Position sitzen Abblendlicht, Fernlicht und Regenleuchte. Beim Warnbli
 
 **Rechts · Messwerte**
 
-Oben steht der Tankfüllstand. Unter 10 % blinkt der Wert orange. Die Kühlmitteltemperatur wird über 105 °C rot. Ganz unten steht die Außentemperatur in gedämpftem Blau.
+Oben steht der Tankfüllstand. Unter 10 % blinkt der Wert orange. Die Kühlmitteltemperatur wird über 105 °C rot. Ganz unten steht die Außentemperatur in hellem Grau.
 
 </td>
-<td width="23%" align="center"><img src="docs/screenshots/gauges.png" width="180" alt="53 Prozent Tankfüllstand, 79 Grad Kühlmittel und 26 Grad Außentemperatur"></td>
+<td width="23%" align="center"><img src="docs/screenshots/gauges.png" width="180" alt="54 Prozent Tankfüllstand, 31 Grad Kühlmittel und 26 Grad Außentemperatur"></td>
 </tr>
 </table>
 
-Die Screenshots stammen aus einer Fahrt in **Assetto Corsa EVO**. Welche Signale SimHub empfängt, hängt vom Spiel und vom Fahrzeug ab. Die Leuchte mit dem Nebelschlusslicht-Symbol reagiert auf das Regenlicht-Signal `RainLightsActive`.
+Die Screenshots stammen aus dem Stand in **Assetto Corsa EVO**. Welche Signale SimHub empfängt, hängt vom Spiel und vom Fahrzeug ab. Die Leuchte mit dem Nebelschlusslicht-Symbol reagiert auf das Regenlicht-Signal `RainLightsActive`.
 
 ## Installation
 
